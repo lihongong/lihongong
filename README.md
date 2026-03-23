@@ -1,12 +1,11 @@
 # Hi, I'm [Ong Li Hong](www.linkedin.com/in/ong-li-hong-598662272) 👋
 
-Third-year Computer Science student at NUS (CGPA: 4.7) passionate about software development, machine learning and systems programming.
+Computer Science student at NUS passionate about software development, machine learning and systems programming.
 
 ## About Me
 - 🎓 Bachelor of Computer Science (Honours) at NUS
 - 🏆 ASEAN Undergraduate Scholar
 - 🔬 Previously a Software Contributor at NUS-OSS RepoSense
-- 👨‍🏫 Teaching Assistant for Introduction to Operating Systems
 - 📍 Based in Singapore
 
 ## Tech Stack
