@@ -1,4 +1,4 @@
-# Hi, I'm [Ong Li Hong](www.linkedin.com/in/ong-li-hong-598662272) 👋
+# Hi, I'm [Ong Li Hong](https://www.linkedin.com/in/ong-li-hong-598662272) 👋
 
 Computer Science student at NUS passionate about software development, machine learning and systems programming.
 
@@ -25,4 +25,4 @@ A fully functional Tetris game built in Java using JavaFX and FXML with clean mo
 
 ## Get in Touch
 - 📧 lihongong90@gmail.com
-- 💼 [LinkedIn](www.linkedin.com/in/ong-li-hong-598662272)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ong-li-hong-598662272)
